@@ -127,8 +127,17 @@ The repository contains the Excel analysis workbook, project documentation, data
 
 This project demonstrates an end-to-end Excel data analytics workflow, from raw data preparation to interactive dashboard development and business insight generation. It provides an analytical view of AI job market trends using Microsoft Excel and Power Query.
 
----
+## Dashboard Preview
+
+The following dashboard provides an interactive overview of AI job market trends, salary analysis, and employment insights.
+
+![AI Jobs Market Dashboard](Dashboard_Preview/AI_Jobs_Dashboard.png)
+
+--------------------------------
 
 **Project Domain:** Data Analytics | Artificial Intelligence  
 **Tools:** Microsoft Excel, Power Query  
 **Project Type:** Data Analytics and Dashboard Development
+
+
+
